@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "quizSets": [
+    {
+      "title": "Kotlin",
+      "description": "Kotlin の文法と標準ライブラリ",
+      "children": [
+        {
+          "title": "基礎",
+          "description": "文法の基本を確認する問題集",
+          "url": "sets/kotlin-basic.json"
+        },
+        {
+          "title": "コルーチン",
+          "description": "非同期処理の書き方と、キャンセルの仕組みを確認する問題集",
+          "url": "sets/kotlin-coroutines.json"
+        },
+        {
+          "title": "標準ライブラリ",
+          "description": "コレクションや文字列の操作",
+          "children": [
+            {
+              "title": "コレクション",
+              "url": "sets/kotlin-collections.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Git の操作",
+      "url": "sets/git.json"
+    },
+    {
+      "title": "正規表現",
+      "description": "基本の記法と、よく使う書き方",
+      "url": "sets/regex.json"
+    }
+  ]
+}

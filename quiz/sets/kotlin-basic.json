@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "text": "再代入できない変数を宣言するキーワードはどれか。",
+      "choices": [
+        "val",
+        "var",
+        "let",
+        "const"
+      ],
+      "answerIndex": 0,
+      "explanation": "val で宣言した変数には再代入できない。"
+    },
+    {
+      "text": "String? 型の変数 s が null のとき、s?.length の値はどれか。",
+      "choices": [
+        "null",
+        "0",
+        "-1",
+        "例外が発生する"
+      ],
+      "answerIndex": 0,
+      "explanation": "安全呼び出し ?. は、左側が null なら null を返す。"
+    },
+    {
+      "text": "次のコードの出力はどれか。\n\nval x = 5\nprintln(if (x > 3) \"A\" else \"B\")",
+      "choices": [
+        "A",
+        "B",
+        "true",
+        "コンパイルエラー"
+      ],
+      "answerIndex": 0,
+      "explanation": "if は式として値を返す。\nx > 3 は true なので \"A\" になる。"
+    },
+    {
+      "text": "継承できるクラスを宣言するときに付ける修飾子はどれか。",
+      "choices": [
+        "final",
+        "open",
+        "inner",
+        "data"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kotlin のクラスは標準で final のため、継承を許すには open を付ける。"
+    },
+    {
+      "text": "data class で自動生成されない関数はどれか。",
+      "choices": [
+        "copy",
+        "toString",
+        "equals",
+        "compareTo"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "text": "左側が null のときだけ右側の値を返す演算子はどれか。",
+      "choices": [
+        "!!",
+        "?:",
+        "?.",
+        "::"
+      ],
+      "answerIndex": 1,
+      "explanation": "?: はエルビス演算子と呼ばれる。"
+    },
+    {
+      "text": "Kotlin では、すべての例外が非検査例外である。",
+      "choices": [
+        "正しい",
+        "誤り"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kotlin には検査例外がなく、catch や宣言を強制されない。"
+    }
+  ]
+}

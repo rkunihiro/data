@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "text": "変更をステージに追加するコマンドはどれか。",
+      "choices": [
+        "git add",
+        "git commit",
+        "git push",
+        "git stash"
+      ],
+      "answerIndex": 0,
+      "explanation": "git add で追加した変更が、次のコミットの対象になる。"
+    },
+    {
+      "text": "新しいブランチを作り、同時に切り替えるコマンドはどれか。",
+      "choices": [
+        "git switch -c",
+        "git branch -d",
+        "git merge",
+        "git log",
+        "git fetch",
+        "git tag"
+      ],
+      "answerIndex": 0,
+      "explanation": "git switch -c <名前> で、作成と切り替えを同時に行う。"
+    },
+    {
+      "text": "リモートの変更を取得するだけで、作業中のブランチには取り込まないコマンドはどれか。",
+      "choices": [
+        "git pull",
+        "git fetch",
+        "git merge"
+      ],
+      "answerIndex": 1,
+      "explanation": "git pull は、取得に加えて取り込みも行う。"
+    }
+  ]
+}
