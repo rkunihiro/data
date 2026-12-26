@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "text": "中断できる関数を宣言するときに付ける修飾子はどれか。",
+      "choices": [
+        "async",
+        "suspend",
+        "await",
+        "yield"
+      ],
+      "answerIndex": 1,
+      "explanation": "suspend を付けた関数は、コルーチンか別の suspend 関数から呼び出す。"
+    },
+    {
+      "text": "結果を Deferred で受け取るコルーチンビルダーはどれか。",
+      "choices": [
+        "launch",
+        "async",
+        "runBlocking",
+        "withContext"
+      ],
+      "answerIndex": 1,
+      "explanation": "async は Deferred を返し、await で結果を受け取る。"
+    },
+    {
+      "text": "CancellationException を捕まえたときの扱いとして適切なものはどれか。",
+      "choices": [
+        "無視する",
+        "再送出する",
+        "エラー画面を表示する",
+        "処理を再試行する"
+      ],
+      "answerIndex": 1,
+      "explanation": "握りつぶすと、キャンセルが呼び出し元に正しく伝わらない。"
+    }
+  ]
+}

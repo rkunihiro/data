@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "text": "listOf(1, 2, 3).map { it * 2 } の結果はどれか。",
+      "choices": [
+        "[2, 4, 6]",
+        "[1, 2, 3]",
+        "[1, 4, 9]",
+        "12"
+      ],
+      "answerIndex": 0,
+      "explanation": "map は、各要素を変換した新しいリストを返す。"
+    },
+    {
+      "text": "条件に合う要素だけを取り出す関数はどれか。",
+      "choices": [
+        "map",
+        "fold",
+        "filter",
+        "zip"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}
